@@ -1,0 +1,20 @@
+{
+  "name": "hayhooks",
+  "package": "hayhooks",
+  "version": "1.0.0",
+  "title": "مكتبة hayhooks للغة APL",
+  "description": "مكتبة hayhooks للغة APL. كلمات عربية للغة APL تلف حزمة hayhooks.",
+  "entry": "hayhooks_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hayhooks"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hayhooks"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hayhooks"
+}
